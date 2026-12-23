@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bacacompost.pages.dev/sitemap.xml
